@@ -6,10 +6,10 @@ title: now
 ---
 
 ## 近況
-最後更新：2026/11/13
+最後更新：2026/11/19
 ### 📖最近看的書
- * 《卡夫卡-六部指標作品》 -卡夫卡
- * 《搖滾記》 -Bob Dylan
+ * 《徬徨少年時》
+ * 《戰爭與和平》（偶爾看一點）
 ### 📄最近在做的事
  * 接受高中課業的摧殘
  * 社團寫c++題目
@@ -19,16 +19,10 @@ title: now
  * 用linux mint
  * 學電吉他
 ### 🎵最近聽的音樂
- *  Bob Dylan - 《Blood on the tracks》
+ *  Bob Dylan - 《John Weasley Harding》 特別是〈I Dreamed I Saw St.Augustine〉
  *  The Beatles - 《Abbey road》
  *  生祥樂隊 - 《江湖卡夫卡》
 
     還有腦中重複播放著〈風神125〉
-### 🎞️最近看的
-  * NiceChord+ (好和弦+) : 音樂相關內容，也是我開始寫blog的原因
-  * Vsause : 一個提供各種奇怪知識的頻道，內容和影片節奏都很讚！
-  * 朱宥勳使出人生攻擊! : 有關文學和相關的東西
-  * Abigail Devoe : 專門介紹黑膠唱片和音樂評論
-  * 音樂家的無聊人生 Musecow : 介紹古典樂
-  * 沒轉外框的學藝股長 : 平面設計師，影片大多和視覺藝術相關
+
   
