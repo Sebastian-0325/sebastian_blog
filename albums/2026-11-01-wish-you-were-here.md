@@ -15,6 +15,7 @@ import AlbumCard from '@site/src/components/AlbumCard';
 
 <AlbumCard {...frontMatter} />
 
+
 ## 精選曲目
 - Shine on Your Crazy Diamond pt.1-9
 - Wish You Were Here
