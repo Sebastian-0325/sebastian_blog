@@ -3,7 +3,7 @@
 title: "Abbey Road"
 year: 1969
 genre: "rock"
-cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/The_Beatles_Abbey_Road_album_cover.jpg/960px-The_Beatles_Abbey_Road_album_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+cover: "https://img.sebastian.tw/albums/abbey-road-640.webp"
 artist: "The Beatles"
 
 ---

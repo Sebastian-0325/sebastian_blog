@@ -3,7 +3,7 @@
 title: "John Lennon/Plastic Ono Band"
 artist: "John Lennon"
 genre: "Rock"
-cover: "https://upload.wikimedia.org/wikipedia/en/a/a4/JLPOBCover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+cover: https://img.sebastian.tw/albums/plastic-ono-band-640.webp
 year: "1970"
 ---
 import AlbumCard from '@site/src/components/AlbumCard';

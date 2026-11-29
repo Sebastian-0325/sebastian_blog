@@ -3,7 +3,7 @@
 title: "The Velvet Underground & Nico"
 artist: "The Velvet Underground/Nico"
 genre: "art rock"
-cover: "https://upload.wikimedia.org/wikipedia/en/0/0c/Velvet_Underground_and_Nico.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+cover: https://img.sebastian.tw/albums/the-velvet-underground-and-nico-640.webp
 year: "1967"
 
 ---

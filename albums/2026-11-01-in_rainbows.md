@@ -3,7 +3,7 @@ title: "In Rainbows "
 artist: "Radiohead"
 year: 2007
 genre: "art rock(?)"
-cover: "https://upload.wikimedia.org/wikipedia/en/1/14/Inrainbowscover.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+cover: https://img.sebastian.tw/albums/in-rainbows-640.webp
 
 slug: in_rainbows
 date: 2026-11-01

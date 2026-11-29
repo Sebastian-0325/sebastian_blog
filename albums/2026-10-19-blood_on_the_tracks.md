@@ -3,7 +3,7 @@ title: "Blood on the Tracks"
 artist: "Bob Dylan"
 year: 1975
 genre: "folk rock"
-cover: "https://upload.wikimedia.org/wikipedia/en/f/fa/Bob_Dylan_-_Blood_on_the_Tracks.jpg"
+cover: "https://img.sebastian.tw/albums/blood-on-the-tracks-640.webp"
 slug: blood_on_the_tracks
 date: 2026-10-19
 published: true

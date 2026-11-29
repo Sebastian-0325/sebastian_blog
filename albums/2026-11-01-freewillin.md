@@ -3,7 +3,7 @@ title: "The Freewheelin' Bob Dylan"
 artist: "Bob Dylan"
 year: 1963
 genre: "folk"
-cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Bob_Dylan_-_The_Freewheelin%27_Bob_Dylan.jpg/960px-Bob_Dylan_-_The_Freewheelin%27_Bob_Dylan.jpg"
+cover: https://img.sebastian.tw/albums/the-freeweelin'-bob-dylan-640.webp
 slug: freewheelin 
 date: 2026-11-01
 published: true

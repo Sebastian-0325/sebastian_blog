@@ -2,7 +2,7 @@
 
 title:  'The Beatles'
 artist: 'the Beatles'
-cover: https://upload.wikimedia.org/wikipedia/commons/2/20/TheBeatles68LP.jpg
+cover: https://img.sebastian.tw/albums/white-album-640.webp
 year: '1968'
 genre : 'rock(?)'
 

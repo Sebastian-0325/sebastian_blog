@@ -3,8 +3,7 @@ title: "Wish You Were Here"
 artist: "Pink FLoyd"
 year: 1975
 genre: "art rock(?)"
-cover: "https://upload.wikimedia.org/wikipedia/en/a/a4/Pink_Floyd%2C_Wish_You_Were_Here_%281975%29.png"
-
+cover: https://img.sebastian.tw/albums/wish-you-were-here-640.webp
 
 slug: wish-you-were-here
 date: 2026-11-01
