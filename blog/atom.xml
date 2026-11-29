@@ -2,11 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://sebastian.tw/blog</id>
     <title>Sebastian.tw Blog</title>
-    <updated>2026-11-29T00:00:00.000Z</updated>
+    <updated>2026-11-30T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://sebastian.tw/blog"/>
     <subtitle>Sebastian.tw Blog</subtitle>
     <icon>https://sebastian.tw/img/favicon-32x32.png</icon>
+    <entry>
+        <title type="html"><![CDATA[圖片搬家]]></title>
+        <id>https://sebastian.tw/blog/img</id>
+        <link href="https://sebastian.tw/blog/img"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[熬夜把圖片搬到Cloudflare R2了。要把整個網站都一起搬過去，才能用子網域的功能。]]></summary>
+        <content type="html"><![CDATA[<p>熬夜把圖片搬到Cloudflare R2了。要把整個網站都一起搬過去，才能用子網域的功能。</p>
+<p>目前把專輯牆那些維基百科圖片換成畫質比較好的版本，放在子網域。之後就可以到處放照片了（灑花～）。</p>
+<img src="https://img.sebastian.tw/albums/the-velvet-underground-and-nico-640.webp" width="350">
+<blockquote>
+<p>只是一根香蕉的照片</p>
+</blockquote>
+<p>順帶一提，加上這篇的話，我終於勉強達到連續四天更新啦。</p>
+<p>更！我今天Duolingo忘記用了🙃</p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[巴結]]></title>
         <id>https://sebastian.tw/blog/budget</id>
