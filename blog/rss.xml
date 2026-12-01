@@ -4,10 +4,30 @@
         <title>Sebastian.tw Blog</title>
         <link>https://sebastian.tw/blog</link>
         <description>Sebastian.tw Blog</description>
-        <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-Hant</language>
+        <item>
+            <title><![CDATA[校車拋錨]]></title>
+            <link>https://sebastian.tw/blog/broken-school-bus</link>
+            <guid>https://sebastian.tw/blog/broken-school-bus</guid>
+            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[今天早上家裡接到校車車長的電話，說車子發不動，會晚到。]]></description>
+            <content:encoded><![CDATA[<p>今天早上家裡接到校車車長的電話，說車子發不動，會晚到。</p>
+<p>等了好一陣子，來的是一輛轎車，下車幫我們開門的居然是原本的校車司機。</p>
+<p>我的站點是整條路線的第二站，已經晚了十幾分鐘的替代校車必須跳過我們，直接從後面的站開始載。
+所以，原本的司機就自己開車載著我、我妹和前一站的學弟<sup><a href="https://sebastian.tw/blog/broken-school-bus#user-content-fn-1-2e810c" id="user-content-fnref-1-2e810c" data-footnote-ref="true" aria-describedby="footnote-label" class="anchorTargetStickyNavbar_Vzrq">1</a></sup>跟學妹去學校。</p>
+<p>就這樣，解鎖人生成就：坐校車司機的車去上學～</p>
+<!-- -->
+<section data-footnotes="true" class="footnotes"><h2 class="anchor anchorTargetStickyNavbar_Vzrq sr-only" id="footnote-label">Footnotes<a href="https://sebastian.tw/blog/broken-school-bus#footnote-label" class="hash-link" aria-label="Footnotes的直接連結" title="Footnotes的直接連結" translate="no">​</a></h2>
+<ol>
+<li class="anchorTargetStickyNavbar_Vzrq" id="user-content-fn-1-2e810c">
+<p>不重要的補充：就是<a class="" href="https://sebastian.tw/blog/budget/">這篇</a>提到的那個國一學弟 <a href="https://sebastian.tw/blog/broken-school-bus#user-content-fnref-1-2e810c" data-footnote-backref="" aria-label="Back to reference 1" class="data-footnote-backref">↩</a></p>
+</li>
+</ol>
+</section>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[今早上學之前]]></title>
             <link>https://sebastian.tw/blog/car-crash</link>
@@ -36,7 +56,7 @@
 <p>只是一根香蕉的照片</p>
 </blockquote>
 <p>順帶一提，加上這篇的話，我終於勉強達到連續四天更新啦。</p>
-<p>更！我今天Duolingo忘記用了🙃</p>]]></content:encoded>
+<p>更！我昨天Duolingo忘記用了🙃</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[巴結]]></title>
