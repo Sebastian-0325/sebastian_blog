@@ -5,7 +5,7 @@ year: 1969
 genre: "rock"
 cover: "https://img.sebastian.tw/albums/abbey-road-640.webp"
 artist: "The Beatles"
-
+slug: abbey-road
 ---
 
 import AlbumCard from '@site/src/components/AlbumCard';

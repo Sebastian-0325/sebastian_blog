@@ -20,7 +20,7 @@ title: now
  * 學電吉他
 ### 🎵最近聽的音樂
  *  Bob Dylan - [《John Weasley Harding》](/albums/john-wesley-harding/)，特別是〈I Dreamed I Saw St.Augustine〉
- *  The Beatles - [《Abbey Road》](/albums/abbey_road/) 越來越喜歡B面的組曲了
+ *  The Beatles - [《Abbey Road》](/albums/abbey-road/) 越來越喜歡B面的組曲了
  *  The Velvet Underground - [《The Velvet Underground》](/albums/the-velvet/) 〈Some Kinda Love〉
 
 
