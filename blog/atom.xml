@@ -2,11 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://sebastian.tw/blog</id>
     <title>Sebastian.tw Blog</title>
-    <updated>2026-12-01T00:00:00.000Z</updated>
+    <updated>2026-12-04T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://sebastian.tw/blog"/>
     <subtitle>Sebastian.tw Blog</subtitle>
     <icon>https://sebastian.tw/img/favicon-32x32.png</icon>
+    <entry>
+        <title type="html"><![CDATA[馬芳彈吉他]]></title>
+        <id>https://sebastian.tw/blog/ma-fang-playing-guitar</id>
+        <link href="https://sebastian.tw/blog/ma-fang-playing-guitar"/>
+        <updated>2026-12-04T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[在生祥樂隊的這場演出裡面，有馬世芳彈吉他！！！]]></summary>
+        <content type="html"><![CDATA[<p>在生祥樂隊的<a href="https://youtu.be/pAB0QOtCU6o" target="_blank" rel="noopener noreferrer" class="">這場演出</a>裡面，有馬世芳彈吉他！！！</p>
+<p><img decoding="async" loading="lazy" src="https://img.sebastian.tw/photos/ma-fang-playing-guitar.png" alt="馬芳彈吉他" class="img_ev3q"></p>
+<blockquote>
+<p>這段solo好帥啊rrr</p>
+</blockquote>
+<p>之前都只有看到零星片段，最近完整的影片終於釋出。馬芳不只介紹、評論音樂厲害，吉他技術也很強，愛了愛了😍😍</p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[校車拋錨]]></title>
         <id>https://sebastian.tw/blog/broken-school-bus</id>
