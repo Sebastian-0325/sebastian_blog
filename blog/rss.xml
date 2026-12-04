@@ -9,6 +9,14 @@
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-Hant</language>
         <item>
+            <title><![CDATA[鐵皮屋]]></title>
+            <link>https://sebastian.tw/blog/houses</link>
+            <guid>https://sebastian.tw/blog/houses</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[鐵皮屋]]></description>
+            <content:encoded><![CDATA[<p><img decoding="async" loading="lazy" src="https://img.sebastian.tw/photos/houses.JPG" alt="鐵皮屋" class="img_ev3q"></p>]]></content:encoded>
+        </item>
+        <item>
             <title><![CDATA[馬芳彈吉他]]></title>
             <link>https://sebastian.tw/blog/ma-fang-playing-guitar</link>
             <guid>https://sebastian.tw/blog/ma-fang-playing-guitar</guid>
@@ -153,6 +161,10 @@
 只是換成了<code>git add .</code>和<code>git push</code>。接下來就剩下等待，盯著git hub 的儀表板看進度圈，看有沒有跑出錯誤訊息。
 這些小瑣事好像讓它變成很莊重的一件事情。</p>
 <p>基本上都是在我的書桌上打字，桌燈調成黃色。我在這桌上用筆電的時間應該比寫作業還多，這裡晚上不太會有人吵我。</p>
+<p><img decoding="async" loading="lazy" src="https://img.sebastian.tw/photos/blog-writing.JPG" alt="筆電" class="img_ev3q"></p>
+<blockquote>
+<p>桌子、黃光桌燈和thinkpad。</p>
+</blockquote>
 <p>目前為止，你所見的每一個文字都是純手動輸入，甚至沒有AI潤飾。我希望我的文字能表達出我這個<strong>人</strong>，就算是再微小的文字細節（包含錯誤和不通順）仍舊是我的一部分，我想完全保留它們。</p>
 <p>寫作的過程中思緒是流動的。一開始不會知道確切能寫出什麼，只有一小撮材料。寫著寫著，靈感會自前面已經寫出的文句之間冒出來，一切都是那麼的自然而流暢，只需要接住它們而已。這也是機器無法取代的，
 機器在決定好主題之後就已經不能變動了（如果下指令的人主題選得很糟更會放大這缺陷），但幸好人腦想得慢（至少我是這樣的），隨時會回心轉意，突然覺得這個句子應該再短一點，
