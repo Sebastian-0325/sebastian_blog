@@ -4,10 +4,21 @@
         <title>Sebastian.tw Blog</title>
         <link>https://sebastian.tw/blog</link>
         <description>Sebastian.tw Blog</description>
-        <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-Hant</language>
+        <item>
+            <title><![CDATA[ranger]]></title>
+            <link>https://sebastian.tw/blog/ranger</link>
+            <guid>https://sebastian.tw/blog/ranger</guid>
+            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[最近在終端機裡裝了ranger，覺得非常好用！]]></description>
+            <content:encoded><![CDATA[<p>最近在終端機裡裝了ranger，覺得非常好用！</p>
+<p>之前不管是改檔名或移動位置都只會用<code>mv</code>，我要先把makdown檔案從專門用來屯文章的<code>Blog</code>資料夾移動到網站目錄下的<code>blog</code>裡面，還要加日期、改檔名（以上每一個步驟都要輸入兩次檔案名稱），想隨便寫個東西都很麻煩。</p>
+<p>現在只要按<code>dd</code>就能剪下，<code>pp</code>貼上，改檔名用大寫<code>I</code>，移動和整理檔案變得超級方便。<del>這樣就沒有藉口不寫blog了。</del></p>
+<p><img decoding="async" loading="lazy" src="https://img.sebastian.tw/photos/ranger.jpg" alt="ranger" class="img_ev3q"></p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[鐵皮屋]]></title>
             <link>https://sebastian.tw/blog/houses</link>
