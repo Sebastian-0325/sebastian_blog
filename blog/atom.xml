@@ -2,11 +2,36 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://sebastian.tw/blog</id>
     <title>Sebastian.tw Blog</title>
-    <updated>2026-12-05T00:00:00.000Z</updated>
+    <updated>2026-12-06T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://sebastian.tw/blog"/>
     <subtitle>Sebastian.tw Blog</subtitle>
     <icon>https://sebastian.tw/img/favicon-32x32.png</icon>
+    <entry>
+        <title type="html"><![CDATA[特權]]></title>
+        <id>https://sebastian.tw/blog/privilege</id>
+        <link href="https://sebastian.tw/blog/privilege"/>
+        <updated>2026-12-06T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[吃火鍋的時候，點餐的是個小女生，看起來大概國小年紀。]]></summary>
+        <content type="html"><![CDATA[<p>吃火鍋的時候，點餐的是個小女生，看起來大概國小年紀。
+她非常流利的為我們介紹不同的湯底、點菜的方式，並劃好了單子。</p>
+<p>等待上菜的時間，我思考著。如果從小回家之後還要像她一樣工作的話，我還會長成現在的樣子嗎?
+我很幸運，生長在一個不需要擔心下一餐吃不吃得飽、有沒有地方住，也不需要我幫忙家裡工作的環境。
+我擁有可以提供我打字和讀書的安靜空間、乾淨書桌、穩定的網路，可以買想買的書、可以為了寫blog買一台筆電。
+外頭有多少的人是連生存下去都有問題，哪有時間看書、聽音樂、思考人生？對他們來說，這些都是奢侈的。</p>
+<p>「能夠花時間在生存以外的事情」本身就是一項特權。</p>
+<p>沒有人能選擇自己出生在哪裡，我不能，那個點菜的妹妹也不能。
+但我必須知道我習以為常的一切並不是那麼的理所當然。我擁有另一些人所沒有的條件，而那很大的部份並不是依靠個人努力得來的<sup><a href="https://sebastian.tw/blog/privilege#user-content-fn-1-c4f68d" id="user-content-fnref-1-c4f68d" data-footnote-ref="true" aria-describedby="footnote-label" class="anchorTargetStickyNavbar_Vzrq">1</a></sup>。
+我並沒有立場去批評或鄙視其他人的生活方式。我所能做的，只是盡量使自己更加完善而已。</p>
+<!-- -->
+<section data-footnotes="true" class="footnotes"><h2 class="anchor anchorTargetStickyNavbar_Vzrq sr-only" id="footnote-label">Footnotes<a href="https://sebastian.tw/blog/privilege#footnote-label" class="hash-link" aria-label="Footnotes的直接連結" title="Footnotes的直接連結" translate="no">​</a></h2>
+<ol>
+<li class="anchorTargetStickyNavbar_Vzrq" id="user-content-fn-1-c4f68d">
+<p>本篇觀點很大一部分受朱宥勳影響 <a href="https://sebastian.tw/blog/privilege#user-content-fnref-1-c4f68d" data-footnote-backref="" aria-label="Back to reference 1" class="data-footnote-backref">↩</a></p>
+</li>
+</ol>
+</section>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ranger]]></title>
         <id>https://sebastian.tw/blog/ranger</id>
@@ -145,9 +170,9 @@
         <content type="html"><![CDATA[<p>我的閱讀速度糟糕至極。</p>
 <p>平均來說，以一本排版不算太滿的書來說，一小時頂多看個十五頁，甚至更少。</p>
 <p>不知道是因為單純技術不佳或是天生遲鈍，我常常在同一個句子或段落僵持很久。
-曾研究過提升閱讀速度的方法，用略讀的方式快速掃描。但試之後發現只要稍稍加快掃過文字的速度，思緒就會跟不上，又慢下來，所掃過得內容完全進不到腦中。</p>
+曾研究過提升閱讀速度的方法，用略讀的方式快速掃描。但試之後發現只要稍稍加快掃過文字的速度，思緒就會跟不上，又慢下來，所掃過的內容完全進不到腦中。</p>
 <p>也可能是因為我常常會停下來挖掘句子的感覺。就算一段句子的意思很明瞭，常常還是感覺不對，又停下來想，反覆的咀嚼，然後想著想著又飄到其他事情上。</p>
-<p>目前最誇張的一次應該是讀《奧本海默》的時候，那時不知道那跟筋不對去讀原文版，就算每天都看還是花了我快<strong>半年</strong>。這就是呆子堅強的毅力（？</p>
+<p>目前最誇張的一次應該是讀《奧本海默》的時候，那時不知道那根筋不對去讀原文版，就算每天都看還是花了我快<strong>半年</strong>。這就是呆子堅強的毅力（？</p>
 <p>如果你覺得讀得慢是因為是原文的關係，那你就錯了。最近看《搖滾記》，才三百頁就花了一個多月才看完。</p>
 <p>不過，讀得慢總比沒有好。至少，閱讀對我來說是一件很令人滿足的事情。</p>]]></content>
     </entry>
@@ -165,10 +190,10 @@
 腦中閃爍著歌詞或是樂句，或是誰跟我說過的話，又或是小時候的夢境。文章的靈感就是在這樣的過程中產生。
 在學校晚自習的時候也常常盯著數學題目發呆，沒有辦法思考題目，想其它事情倒是挺靈活的。班上每天都發生好多事，不見得是多重要<sup><a href="https://sebastian.tw/blog/blog-writing#user-content-fn-1-aba8f1" id="user-content-fnref-1-aba8f1" data-footnote-ref="true" aria-describedby="footnote-label" class="anchorTargetStickyNavbar_Vzrq">1</a></sup>，但總有回想不完的事情輪流在腦海中播放著。</p>
 <p>經過一整天之後，腦中會留下很多素材。</p>
-<p>回到家雜七雜八的事情做完後，我會打開我的thinkpad l390（假如還記得的話），在家目錄裡面的<code>/Blog</code>用<code>micro </code>寫一些東西，寫不下去了就就先屯著。過一段時間後想起它，再稍微修改一下子和詞彙，
+<p>回到家雜七雜八的事情做完後，我會打開我的thinkpad l390（假如還記得的話），在家目錄裡面的<code>/Blog</code>用<code>micro </code>寫一些東西，寫不下去了就先囤著。過一段時間後想起它，再稍微修改一下子和詞彙，
 加上日期、標題跟slug，丟到網站目錄。輸進<code>npm run start</code>檢查一下。</p>
-<p>總覺得在終端機部屬網站的過程有一種儀式感，就像以前人們寫信要折好、封蠟、慎重的把信紙夾進信封裡頭，
-只是換成了<code>git add .</code>和<code>git push</code>。接下來就剩下等待，盯著git hub 的儀表板看進度圈，看有沒有跑出錯誤訊息。
+<p>總覺得在終端機部署網站的過程有一種儀式感，就像以前人們寫信要折好、封蠟、慎重的把信紙夾進信封裡頭，
+只是換成了<code>git add .</code>和<code>git push</code>。接下來就剩下等待，盯著GitHub 的儀表板看進度圈，看有沒有跑出錯誤訊息。
 這些小瑣事好像讓它變成很莊重的一件事情。</p>
 <p>基本上都是在我的書桌上打字，桌燈調成黃色。我在這桌上用筆電的時間應該比寫作業還多，這裡晚上不太會有人吵我。</p>
 <p><img decoding="async" loading="lazy" src="https://img.sebastian.tw/photos/blog-writing.JPG" alt="筆電" class="img_ev3q"></p>
@@ -178,7 +203,7 @@
 <p>目前為止，你所見的每一個文字都是純手動輸入，甚至沒有AI潤飾。我希望我的文字能表達出我這個<strong>人</strong>，就算是再微小的文字細節（包含錯誤和不通順）仍舊是我的一部分，我想完全保留它們。</p>
 <p>寫作的過程中思緒是流動的。一開始不會知道確切能寫出什麼，只有一小撮材料。寫著寫著，靈感會自前面已經寫出的文句之間冒出來，一切都是那麼的自然而流暢，只需要接住它們而已。這也是機器無法取代的，
 機器在決定好主題之後就已經不能變動了（如果下指令的人主題選得很糟更會放大這缺陷），但幸好人腦想得慢（至少我是這樣的），隨時會回心轉意，突然覺得這個句子應該再短一點，
-在這段和那段中間可以在加個什麼主題，又或是這句子後應該接個句點而不是逗點。過去所認為的缺點反而使我們獨特。</p>
+在這段和那段中間可以再加個什麼主題，又或是這句子後應該接個句點而不是逗點。過去所認為的缺點反而使我們獨特。</p>
 <p>嗯，差不多就是這樣子。</p>
 <!-- -->
 <section data-footnotes="true" class="footnotes"><h2 class="anchor anchorTargetStickyNavbar_Vzrq sr-only" id="footnote-label">Footnotes<a href="https://sebastian.tw/blog/blog-writing#footnote-label" class="hash-link" aria-label="Footnotes的直接連結" title="Footnotes的直接連結" translate="no">​</a></h2>
@@ -223,11 +248,12 @@
         <id>https://sebastian.tw/blog/double-layered-dream</id>
         <link href="https://sebastian.tw/blog/double-layered-dream"/>
         <updated>2026-11-02T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[前幾天夢到在一個法國飯店（其實我也不確定是哪國，因為從頭到尾沒有人外國人跟我講話），有在牆外的那種透明電梯。玻璃是半圓圓柱，上面有一些水垢。]]></summary>
-        <content type="html"><![CDATA[<p>前幾天夢到在一個法國飯店（其實我也不確定是哪國，因為從頭到尾沒有人外國人跟我講話<sup><a href="https://sebastian.tw/blog/double-layered-dream#user-content-fn-1-54a764" id="user-content-fnref-1-54a764" data-footnote-ref="true" aria-describedby="footnote-label" class="anchorTargetStickyNavbar_Vzrq">1</a></sup>），有在牆外的那種透明電梯。玻璃是半圓圓柱，上面有一些水垢。
-搭電梯進到大廳，天花板挑得很高，大該就像台北車站那種在再低一點，很寬闊，不過看起來高級多了。地上鋪著短毛深色地毯，室內有一種類似《進級的鼓手》那種黃色調。</p>
+        <summary type="html"><![CDATA[前幾天夢到在一個法國飯店（其實我也不確定是哪國，因為從頭到尾沒有外國人跟我講話），有在牆外的那種透明電梯。玻璃是半圓圓柱，上面有一些水垢。]]></summary>
+        <content type="html"><![CDATA[<p>前幾天夢到在一個法國飯店（其實我也不確定是哪國，因為從頭到尾沒有外國人跟我講話<sup><a href="https://sebastian.tw/blog/double-layered-dream#user-content-fn-1-54a764" id="user-content-fnref-1-54a764" data-footnote-ref="true" aria-describedby="footnote-label" class="anchorTargetStickyNavbar_Vzrq">1</a></sup>），有在牆外的那種透明電梯。玻璃是半圓圓柱，上面有一些水垢。
+搭電梯進到大廳，天花板挑得很高，大概就像台北車站那種在再低一點，很寬闊，不過看起來高級多了。地上鋪著短毛深色地毯，室內有一種類似《進擊的鼓手》那種黃色調。</p>
 <p>飯店裡面有一層有一間圖書館，是木地板的，格局像是適合親子的但配色又比較成熟，不用脫鞋，有點陰暗但不會陰森或破舊。不知道為什麼，裡面很多中文書，我記得還拿起幾本來看，但已經忘記拿的是什麼。</p>
-<p>我進到電梯裡，按了五樓，結果直接通到屋頂。門打開，冷氣和管現在我眼前，我又退回去，發現除了一樓其他按鈕都不能按（在這之前，好像有人跟我說電梯搭到屋頂或一樓就不能再去別層樓了<sup><a href="https://sebastian.tw/blog/double-layered-dream#user-content-fn-2-54a764" id="user-content-fnref-2-54a764" data-footnote-ref="true" aria-describedby="footnote-label" class="anchorTargetStickyNavbar_Vzrq">2</a></sup>）。電梯看起來不太靠普，所以有一點害怕，但還是下去了。
+<p>我進到電梯裡，按了五樓，結果直接通到屋頂。門打開，冷氣和管線在我眼前，我又退回去，發現除了一樓其他按鈕都不能按（在這之前，好像有人跟我說電梯搭到屋頂或一樓就不能再去別層樓了<sup><a href="https://sebastian.tw/blog/double-layered-dream#user-content-fn-2-54a764" id="user-content-fnref-2-54a764" data-footnote-ref="true" aria-describedby="footnote-label" class="anchorTargetStickyNavbar_Vzrq">2</a></sup>）。
+電梯看起來不太靠譜，所以有一點害怕，但還是下去了。
 電梯門打開，眼前是一個小小的戶外停車場。從周圍樹木上深綠的葉片推測，應該是夏天午後大概兩三點。過路口走上人行道，接下來就沒印象了。</p>
 <p>醒了以後，發現是一場夢。這時畫面有點灰色調，早上常常是這個顏色。我跟我媽描述我的夢境，然後又斷片了一段時間。</p>
 <p>結果我又醒了，六點10分，該吃早餐去學校了。發現剛剛的起床不過是另一場夢罷了。</p>
@@ -254,7 +280,7 @@
 <p>大概是今年初，在網站上買琴譜（那時候還沒看到<a href="https://wiwi.blog/blog/musescore-com-scam" target="_blank" rel="noopener noreferrer" class="">wiwi的文章</a>)，結果幾個月後信用卡被扣會員方案的款項，
 當時也就只好把它取消，摸摸鼻子認了。</p>
 <p>結果，今天又被扣款了。都已經按取消訂閱了，又來。(@#@$@#$^%#！)</p>
-<p>到底是對自家的服務多沒自信才需要這樣費盡心機騙人訂閱啊？如果你真的能提供好的服務，哪怕用戶取消訂閱？如果是好的平台，就算寫一個大大的取消訂閱在主畫面中間也不用擔心，根本就不需要
+<p>到底是對自家的服務多沒自信才需要這樣費盡心機騙人訂閱啊？如果你真的能提供好的服務，哪會怕用戶取消訂閱？如果是好的平台，就算寫一個大大的取消訂閱在主畫面中間也不用擔心，根本就不需要
 把它藏很難找到的地方，還把它叫做「更變你的權益」。</p>
 <p>越寫越氣。這篇就是我對musescore.com的<a href="https://wiwi.blog/blog/blog-revenge/" target="_blank" rel="noopener noreferrer" class="">復仇</a>。對於這種沒良心又對自己服務沒自信的公司，你們應該知道要怎麼做吧？</p>]]></content>
     </entry>
@@ -266,15 +292,15 @@
         <summary type="html"><![CDATA[專輯牆]]></summary>
         <content type="html"><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="專輯牆">專輯牆<a href="https://sebastian.tw/blog/album-wall,book-list#%E5%B0%88%E8%BC%AF%E7%89%86" class="hash-link" aria-label="專輯牆的直接連結" title="專輯牆的直接連結" translate="no">​</a></h2>
 <p>經歷了好幾個與網頁程式搏鬥的夜晚，<a class="" href="https://sebastian.tw/albums">專輯牆</a>終於上線啦！
-這裡會放上我最珍愛的專輯們和我所關注的曲目。目前已經放上幾張狄倫專輯，其他的就之後在慢慢放上去吧。</p>
+這裡會放上我最珍愛的專輯們和我所關注的曲目。目前已經放上幾張狄倫專輯，其他的就之後再慢慢放上去吧。</p>
 <p>我不把這視為樂評，只是放上我對於這張專輯的想法，所以把ai幫我寫的評分區塊移除了。</p>
 <p>我的品味還不足以寫出好的音樂評論。</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="待讀書單">待讀書單<a href="https://sebastian.tw/blog/album-wall,book-list#%E5%BE%85%E8%AE%80%E6%9B%B8%E5%96%AE" class="hash-link" aria-label="待讀書單的直接連結" title="待讀書單的直接連結" translate="no">​</a></h2>
 <p>另外一個新增的頁面是<a class="" href="https://sebastian.tw/books">待讀書單</a>。
-之前在<a href="https://philomedium.com/biblio/80331" target="_blank" rel="noopener noreferrer" class="">《如何閱讀一本書》</a>裡的推薦書目裡看到好多書都想看，就一直很想找一張紙把我未來想看的書做成一份書單
+之前在<a href="https://philomedium.com/biblio/80331" target="_blank" rel="noopener noreferrer" class="">《如何閱讀一本書》</a>裡的推薦書目裡看到好多書都想看，就一直很想找一張紙把我未來想看的書做成一份書單。
 既然現在有了網站，就把它寫在這裡吧。</p>
 <p>我打算看完一本就把它劃掉，長期下來就能紀錄自己的閱讀軌跡。</p>
-<p>(<del>新增的速度一定是遠大於的劃掉的速度</del>)</p>]]></content>
+<p>(<del>新增的速度一定是遠大於劃掉的速度</del>)</p>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[個人網站是湖濱小屋]]></title>
@@ -283,8 +309,8 @@
         <updated>2026-10-15T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[發呆的時候突然想到，自己的網站不就是《湖濱散記》中的小木屋嗎？]]></summary>
         <content type="html"><![CDATA[<p>發呆的時候突然想到，自己的網站不就是《湖濱散記》中的小木屋嗎？</p>
-<p>梭羅在華爾登湖畔自己建造自己的小屋，平時就在裡面看書、寫書，過上自己自足、遠離世俗的生活。
-這不就就是獨立網站在做的事情嗎？</p>
+<p>梭羅在華爾登湖畔自己建造自己的小屋，平時就在裡面看書、寫書，過上自給自足、遠離世俗的生活。
+這不就是獨立網站在做的事情嗎？</p>
 <ul>
 <li class="">寫文章 →寫blog</li>
 <li class="">看書 → 讀別人的blog</li>
