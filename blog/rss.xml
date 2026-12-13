@@ -4,10 +4,20 @@
         <title>Sebastian.tw Blog</title>
         <link>https://sebastian.tw/blog</link>
         <description>Sebastian.tw Blog</description>
-        <lastBuildDate>Sun, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-Hant</language>
+        <item>
+            <title><![CDATA[/links上線]]></title>
+            <link>https://sebastian.tw/blog/blog-roll</link>
+            <guid>https://sebastian.tw/blog/blog-roll</guid>
+            <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[把連結大致列出來了，雖然還不太完整。]]></description>
+            <content:encoded><![CDATA[<p>把<a class="" href="https://sebastian.tw/links">連結</a>大致列出來了，雖然還不太完整。</p>
+<p>會把它叫做<code>/links</code>而不叫部落卷，是因為我還希望加入其他種類的網站而不限於個人部落格。之後找到什麼有趣的網站再慢慢加進來。</p>
+<p>我有很多簡介還沒想好怎麼寫。如果對於我該怎麼描述你的網站有任何想法的話（<del>假如真的有人在看</del>），可以告訴我喔。</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[特權]]></title>
             <link>https://sebastian.tw/blog/privilege</link>
@@ -28,7 +38,7 @@
 <section data-footnotes="true" class="footnotes"><h2 class="anchor anchorTargetStickyNavbar_Vzrq sr-only" id="footnote-label">Footnotes<a href="https://sebastian.tw/blog/privilege#footnote-label" class="hash-link" aria-label="Footnotes的直接連結" title="Footnotes的直接連結" translate="no">​</a></h2>
 <ol>
 <li class="anchorTargetStickyNavbar_Vzrq" id="user-content-fn-1-c4f68d">
-<p>本篇觀點很大一部分受朱宥勳影響 <a href="https://sebastian.tw/blog/privilege#user-content-fnref-1-c4f68d" data-footnote-backref="" aria-label="Back to reference 1" class="data-footnote-backref">↩</a></p>
+<p>受到前一陣子網路上的討論和<a href="http://phiphicake.blogspot.com/2026/01/blog-post.html" target="_blank" rel="noopener noreferrer" class="">一些有關霹靂矩的文章</a>啟發 <a href="https://sebastian.tw/blog/privilege#user-content-fnref-1-c4f68d" data-footnote-backref="" aria-label="Back to reference 1" class="data-footnote-backref">↩</a></p>
 </li>
 </ol>
 </section>]]></content:encoded>
@@ -355,14 +365,6 @@
             <content:encoded><![CDATA[<p>John Lennon:<a href="https://youtu.be/t1Jm5epJr10" target="_blank" rel="noopener noreferrer" class="">"I am the walrus!!"</a></p>
 <p>還是John:<a href="https://youtu.be/aBQIAWh3YBs" target="_blank" rel="noopener noreferrer" class="">"The walrus was Paul!"</a></p>
 <p>又是John:<a href="https://youtu.be/aCNkPpq1giU" target="_blank" rel="noopener noreferrer" class="">"I was the walrus."</a></p>]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[This is my blog.]]></title>
-            <link>https://sebastian.tw/blog/this_is_my_blog</link>
-            <guid>https://sebastian.tw/blog/this_is_my_blog</guid>
-            <pubDate>Sat, 26 Sep 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[歡迎來到這裡!!]]></description>
-            <content:encoded><![CDATA[<p>歡迎來到這裡!!</p>]]></content:encoded>
         </item>
     </channel>
 </rss>
