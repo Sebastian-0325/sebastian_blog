@@ -130,6 +130,11 @@ const config = {
 		    label: '書單',
 		  	position: 'left'
 		  },
+		  {
+		    to: '/links',
+		    label: '連結',
+		    position: 'left'
+		  		  },
          
         ],
       },
@@ -159,6 +164,10 @@ const config = {
               {
                 label: '書單/books',
                 to: '/books',
+               }, 
+               {
+               	label: '連結/links',
+               	to: '/links',
                },
             ],
           },
