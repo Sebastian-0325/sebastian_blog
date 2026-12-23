@@ -2,11 +2,58 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://sebastian.tw/albums</id>
     <title>Sebastian.tw Blog</title>
-    <updated>2026-11-30T00:00:00.000Z</updated>
+    <updated>2026-12-23T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://sebastian.tw/albums"/>
     <subtitle>Sebastian.tw Blog</subtitle>
     <icon>https://sebastian.tw/img/favicon-32x32.png</icon>
+    <entry>
+        <title type="html"><![CDATA[Music from Big Pink]]></title>
+        <id>https://sebastian.tw/albums/music-from-big-pink</id>
+        <link href="https://sebastian.tw/albums/music-from-big-pink"/>
+        <updated>2026-12-23T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The Band跟Dylan在粉紅屋子裡頭做出來的音樂，部份歌詞由狄倫創作，也是搖滾史上超級重要的一張專輯。]]></summary>
+        <content type="html"><![CDATA[<div style="display:flex;border:1px solid var(--ifm-color-emphasis-300);border-radius:12px;padding:16px;margin-bottom:20px;background:var(--ifm-card-background-color);box-shadow:0 4px 12px rgba(0,0,0,0.05);max-width:600px"><div style="margin-right:20px;flex-shrink:0"><img src="https://img.sebastian.tw/albums/music-from-big-pink-640.webp" alt="Music from Big Pink - The Band" width="150" height="150" loading="lazy" style="border-radius:8px;object-fit:cover;display:block"></div><div style="display:flex;flex-direction:column;justify-content:center;flex-grow:1"><div><h3 style="margin:0 0 4px 0;font-size:1.4rem">Music from Big Pink</h3><p style="margin:0 0 12px 0;color:var(--ifm-color-emphasis-700);font-weight:500">The Band</p><div style="font-size:0.9rem;color:var(--ifm-color-emphasis-600)"><div>發行年份：<!-- -->1968</div><div>音樂曲風：<!-- -->roots rock</div></div></div></div></div>
+<p>The Band跟Dylan在粉紅屋子裡頭做出來的音樂，部份歌詞由狄倫創作，也是搖滾史上超級重要的一張專輯。</p>
+<p>話說狄倫畫的專輯封面挺可愛的。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="精選曲目">精選曲目<a href="https://sebastian.tw/albums/music-from-big-pink#%E7%B2%BE%E9%81%B8%E6%9B%B2%E7%9B%AE" class="hash-link" aria-label="精選曲目的直接連結" title="精選曲目的直接連結" translate="no">​</a></h2>
+<ul>
+<li class="">Tears of Rage</li>
+<li class="">The Weight</li>
+<li class="">I Shall Be Released</li>
+</ul>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Complete Matrix Tape]]></title>
+        <id>https://sebastian.tw/albums/the-matrix-tape</id>
+        <link href="https://sebastian.tw/albums/the-matrix-tape"/>
+        <updated>2026-12-23T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[很喜歡這張實況專輯的vibe（特別是I'm waiting for the Man(version 1))]]></summary>
+        <content type="html"><![CDATA[<div style="display:flex;border:1px solid var(--ifm-color-emphasis-300);border-radius:12px;padding:16px;margin-bottom:20px;background:var(--ifm-card-background-color);box-shadow:0 4px 12px rgba(0,0,0,0.05);max-width:600px"><div style="margin-right:20px;flex-shrink:0"><img src="https://img.sebastian.tw/albums/the-matrix-tape-640.webp" alt="The Complete Matrix Tape - the Velvet Underground" width="150" height="150" loading="lazy" style="border-radius:8px;object-fit:cover;display:block"></div><div style="display:flex;flex-direction:column;justify-content:center;flex-grow:1"><div><h3 style="margin:0 0 4px 0;font-size:1.4rem">The Complete Matrix Tape</h3><p style="margin:0 0 12px 0;color:var(--ifm-color-emphasis-700);font-weight:500">the Velvet Underground</p><div style="font-size:0.9rem;color:var(--ifm-color-emphasis-600)"><div>發行年份：<!-- -->2015</div><div>音樂曲風：<!-- -->pop rock(?)</div></div></div></div></div>
+<p>很喜歡這張實況專輯的vibe（特別是<a href="https://youtu.be/p86QDW0-2Wo" target="_blank" rel="noopener noreferrer" class="">I'm waiting for the Man(version 1)</a>)</p>
+<p>還有<a href="https://youtu.be/_RPCI2H1sV4" target="_blank" rel="noopener noreferrer" class="">Sister Ray</a>彈了快40分鐘也太長了吧</p>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[White Light/White Heat]]></title>
+        <id>https://sebastian.tw/albums/white-light-white-heat</id>
+        <link href="https://sebastian.tw/albums/white-light-white-heat"/>
+        <updated>2026-12-23T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[應該是the Velvet Underground最難入手的一張專輯。如果第一次聽他們的作品是這一張的話，我應該會被嚇到。]]></summary>
+        <content type="html"><![CDATA[<div style="display:flex;border:1px solid var(--ifm-color-emphasis-300);border-radius:12px;padding:16px;margin-bottom:20px;background:var(--ifm-card-background-color);box-shadow:0 4px 12px rgba(0,0,0,0.05);max-width:600px"><div style="margin-right:20px;flex-shrink:0"><img src="https://img.sebastian.tw/albums/white-light-white-heat-640.webp" alt="White Light/White Heat - the Velvet Underground" width="150" height="150" loading="lazy" style="border-radius:8px;object-fit:cover;display:block"></div><div style="display:flex;flex-direction:column;justify-content:center;flex-grow:1"><div><h3 style="margin:0 0 4px 0;font-size:1.4rem">White Light/White Heat</h3><p style="margin:0 0 12px 0;color:var(--ifm-color-emphasis-700);font-weight:500">the Velvet Underground</p><div style="font-size:0.9rem;color:var(--ifm-color-emphasis-600)"><div>發行年份：<!-- -->1968</div><div>音樂曲風：<!-- -->art rock(?)</div></div></div></div></div>
+<p>應該是the Velvet Underground最難入手的一張專輯。如果第一次聽他們的作品是這一張的話，我應該會被嚇到。</p>
+<p>Sister Ray在專輯內已經長達17分鐘，在後來的現場實況更是達到了40分鐘的驚人長度。整首歌只有重複兩個和弦，音量非常大，
+之前我在耳機裡面播都被我媽嫌吵。
+據說他們錄音工程師在錄到一半的時候衝出去錄音室外，說：「他媽的，你們付我的錢不足以讓我承受這個，自己錄完再找我回來！」</p>
+<p>有人說聽Sister Ray就像是「去地獄走過一趟」，我反倒蠻喜歡去地獄的（<del>我真的是怪人</del>），它讓我想跟著跳舞。</p>
+<p>說實在，我也沒有完全搞清楚歌詞到底了什麼，只知道裡頭有水手、sister ray還有一些可能帶有性暗示的句子。</p>
+<p>第一次認真聽The Gift是一次去宜蘭的時候，正經過雪隧。歌詞越聽越不對勁，從原本很輕鬆的故事變得毛毛的，就先不暴雷了。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="精選曲目">精選曲目<a href="https://sebastian.tw/albums/white-light-white-heat#%E7%B2%BE%E9%81%B8%E6%9B%B2%E7%9B%AE" class="hash-link" aria-label="精選曲目的直接連結" title="精選曲目的直接連結" translate="no">​</a></h2>
+<ul>
+<li class="">White Light/White Heat</li>
+<li class="">The Gift</li>
+<li class="">Sister Ray</li>
+</ul>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[John Wesley Harding]]></title>
         <id>https://sebastian.tw/albums/john-wesley-harding</id>
