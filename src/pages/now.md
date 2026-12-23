@@ -6,7 +6,7 @@ title: now
 ---
 
 ## 近況
-最後更新：2026/12/08
+最後更新：2026/12/23
 ### 📖正在看的書
  * 《島鏈有事》
  * 《戰爭與和平》（偶爾看一點）
@@ -19,8 +19,7 @@ title: now
  * 用linux mint
  * 學電吉他
 ### 🎵最近聽的音樂
- *  Bob Dylan - [《John Wesley Harding》](/albums/john-wesley-harding/)，特別是〈I Dreamed I Saw St.Augustine〉
- *  The Beatles - [《Abbey Road》](/albums/abbey-road/) 越來越喜歡B面的組曲了
+ * The Band - [《Music from Big Pink》](/albums/music-from-big-pink)〈The Weight〉，特別是[the Last Waltz實況版本](https://youtu.be/Z2eTW8qZBtk)
  *  The Velvet Underground - [《The Velvet Underground》](/albums/the-velvet/) 〈Some Kinda Love〉
 
 
